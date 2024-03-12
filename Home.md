@@ -10,4 +10,6 @@ Text Inserted here
 ##### Heading 5
 ###### Heading 6
 
-|col|col|col|
+|Col1|Col2|Col|
+--- | --- | --- 
+|Col1|Col2|Col|
