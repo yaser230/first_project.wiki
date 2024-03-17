@@ -12,3 +12,8 @@ Moodle is a learning platform used to augment and move existing learning environ
 3. select your topic.
 4. Click on a link of your file and it will be downloaded.
 
+# How to upload a file from Edugate ?
+![image](https://github.com/yaser230/first_project/assets/163129156/10507954-4e84-4f38-9c3b-ff243e63fd62)
+1. After you have been selected your cousre.
+2. You have to enter to your upload file link.
+3. You can yo upload your file.
